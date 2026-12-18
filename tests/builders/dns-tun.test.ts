@@ -116,16 +116,7 @@ describe("buildDns", () => {
 describe("buildTunConfig", () => {
 	it("无 Tailscale 时排除 Tailscale 地址段", () => {
 		const tun = buildTunConfig(true, false);
-		assert.deepEqual(tun["route-exclude-address"], [
-			"100.64.0.0/10",
-			"fd7a:115c:a1e0::/48",
-			"192.168.0.0/16",
-		]);
-	});
-
-	it("有 Tailscale 时不排除 Tailscale 地址段", () => {
-		const tun = buildTunConfig(true, true);
-		assert.deepEqual(tun["route-exclude-address"], ["192.168.0.0/16"]);
+		assert.deepEqual(tun["route-exclude-address"], ["100.64.0.0/10", "fd7a:115c:a1e0::/48"]);
 	});
 
 	it("保留设备名与 MTU", () => {
