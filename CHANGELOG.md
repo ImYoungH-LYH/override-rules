@@ -1,5 +1,11 @@
 # Changelog
 
+## [2.10.9](https://github.com/powerfullz/override-rules/compare/src-v2.10.8...src-v2.10.9) (2026-12-18)
+
+
+### Features
+
+- Add WeChat direct rules and update tun config ([018068f](https://github.com/powerfullz/override-rules/commit/018068f08a0e23c77b46b748227858cabe40bb70))
 ## [2.10.8](https://github.com/powerfullz/override-rules/compare/...src-v2.10.8) (2026-12-18)
 
 
