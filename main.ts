@@ -48,6 +48,20 @@ function main(config: ClashConfig): ClashConfig {
 		throw new Error("[powerfullz 的覆写脚本] 错误：Clash 配置中缺少有效的 proxies 字段");
 	}
 
+	// 兼容 Xray 26.9.8+ REALITY 握手
+	for (const node of config.proxies) {
+		const realityOpts = node["reality-opts"];
+
+		if (
+			node.type === "vless" &&
+			realityOpts &&
+			typeof realityOpts === "object" &&
+			!Array.isArray(realityOpts)
+		) {
+			(realityOpts as Record<string, unknown>)["support-x25519mlkem768"] = true;
+		}
+	}
+
 	const flags = buildFeatureFlags(readRawArgs());
 	const nodes = analyzeNodes(config.proxies, flags.countryThreshold);
 	const lists = buildBaseLists({
