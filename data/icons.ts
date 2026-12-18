@@ -43,6 +43,7 @@ export const ICONS = {
 	telegram: `${SELF}/Telegram.png`,
 	twitter: `${QURE}/Twitter.png`,
 	weibo: `${QURE}/Weibo.png`,
+	wechat: `${QURE}/WeChat.png`,
 	truthSocial: `${SELF}/Truth_Social.png`,
 	ehentai: `${SELF}/Ehentai.png`,
 	pikpak: `${SELF}/PikPak.png`,

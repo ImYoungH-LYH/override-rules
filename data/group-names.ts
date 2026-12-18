@@ -36,6 +36,7 @@ export const PROXY_GROUPS = {
 	TWITTER: "Twitter",
 	TWITCH: "Twitch",
 	WEIBO: "新浪微博",
+	WECHAT: "微信",
 	PIKPAK: "PikPak网盘",
 	SOGOU_INPUT: "搜狗输入法",
 	AD_BLOCK: "广告拦截",
