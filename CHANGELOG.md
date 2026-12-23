@@ -1,5 +1,11 @@
 # Changelog
 
+## [2.10.10](https://github.com/powerfullz/override-rules/compare/src-v2.10.9...src-v2.10.10) (2026-12-23)
+
+
+### Features
+
+- Add independent WeChat proxy group ([9c400f1](https://github.com/powerfullz/override-rules/commit/9c400f158a7a67528366316ede608ecbdb1a6858))
 ## [2.10.9](https://github.com/powerfullz/override-rules/compare/src-v2.10.8...src-v2.10.9) (2026-12-18)
 
 
